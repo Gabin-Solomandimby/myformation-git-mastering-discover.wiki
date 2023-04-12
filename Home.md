@@ -1,6 +1,6 @@
 Welcome to the myformation-git-mastering-discover wiki!
 En cas d’erreur du premier PUSH vers GitHub
-Dans le ca où vous avez la malchance de tomber sur ce message d’erreur sur votre console lorsque vous essayez d’utiliser  git push: 
+Dans le ca où vous avez la malchance de tomber sur ce message d’erreur sur votre console lorsque vous essayez d’utiliser  git push: ![git push]("C:\Users\sorajaon\Pictures\Screenshots\git-push.png")
 
 $ git push --set-upstream origin main
 remote: Support for password authentication was removed on August 13, 2021.
