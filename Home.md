@@ -26,8 +26,9 @@ D'ouvrir le Gestionnaire d’identification (Credential Manager) et supprimer si
 et y ajouter le nouveau jeton qu’on vient de générer dans le champ Mot de passe.
 
 Une autre solution simple en une seule commande pour ceux qui veulent utiliser leur [clé SSH ajoutée au compte GitHub](https://docs.google.com/document/d/1j_3y4DEIecGVBsyQzUv3-zw__uNtJYbNo_aZiYPxaCY/edit#heading=h.i66qmjosg346).
-Prérequi, avoir fait la partie création d’une clé SSH et l’ajout de clé SSH dans GitHub;
-Après l’échec du push, procédez comme suit:
+**Prérequi**:
+avoir fait la partie création d’une clé SSH et l’ajout de clé SSH dans GitHub;
+**Après l’échec du push, procédez comme suit:**
 
 Voici le résultat dans ma console Bash:
 
